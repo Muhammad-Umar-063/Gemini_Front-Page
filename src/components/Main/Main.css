@@ -1,0 +1,131 @@
+body{
+    color: white;
+    background-color: black;
+    height: 100vh;
+}
+
+.logo p{
+    color: rgb(203, 203, 203);
+    font-size: 20px;
+    margin: 25px;
+}
+
+.logo{
+    display: flex;
+    margin-left: 50px;
+    padding-inline: 20px;
+
+}
+
+.main-content{
+    height: 78vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 270px;
+}
+
+.chat-box{
+    width: 700px;
+    height: 120px;
+    /* border: 1px solid gray; */
+    border-radius: 30px;
+    background-color: #1e1f21;
+}
+
+.input-area{
+    padding: 5px;
+    margin: 20px;
+    width: 94%;
+    background: transparent;
+    border: none;
+    height: 40px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.send-icon{
+    width: 20px;
+    height: 20px;
+    float: right;
+    margin-right: 22px;
+    margin-top: -5px;
+    cursor: pointer;
+    filter: brightness(0) invert(1);
+}
+
+::placeholder{
+    color: rgb(179, 179, 179);
+}
+
+.main-content p{
+    color: rgb(222, 222, 222);
+    font-size: 35px;
+    font-weight: small;
+    margin-bottom: 25px;
+    margin-right: 90px;
+}
+
+.main-content h1{
+    color: rgb(255, 255, 255);
+    font-size: 22px;
+    margin-bottom: 0px;
+    font-weight: lighter;
+    margin-right: 550px;
+}
+
+.gemini-icon{
+    width: 25px;
+    height: 25px;
+}
+
+.arrow-icon{
+    width: 20px;
+    height: 20px;
+    float: right;
+    margin-right: 40px;
+    margin-top: -5px;
+    cursor: pointer;
+    filter: brightness(0) invert(1);
+}
+
+.add-icon{
+    width: 20px;
+    height: 20px;
+    float: left;
+    margin-left: 22px;
+    margin-top: -5px;
+    cursor: pointer;
+    filter: brightness(0) invert(1);
+}
+
+.tools-icon{
+    width: 20px;
+    height: 20px;
+    float: left;
+    margin-left: 30px;
+    margin-top: -5px;
+    cursor: pointer;
+    filter: brightness(0) invert(1);
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 35px;
+    gap: 10px;
+}
+
+.image{
+    width: 150px;
+    height: 50px;
+    font-size: medium;
+    border-radius: 50px;
+    background-color: #eeeeee10;
+    color: rgba(255, 255, 255, 0.699);
+    border: none;
+}

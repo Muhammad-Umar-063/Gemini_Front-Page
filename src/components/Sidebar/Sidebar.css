@@ -1,0 +1,44 @@
+.top img{
+    filter: brightness(0) invert(1);
+    width: 18px;
+    display: block;
+}
+.bottum img{
+    filter: brightness(0) invert(1);
+    width: 18px;
+    display: block;
+}
+
+.side-bar{
+    width: 70px;
+    height: 100vh;
+    background-color: #1e1f21;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.top {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.bottum{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.menu-icon, .chats-icon, .settings-icon{
+    cursor: pointer;
+}
+
+.side-nav{
+    width: 70px;
+    position: absolute;
+    top: 0;
+}
